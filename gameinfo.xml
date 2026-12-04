@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./VolkyTFColl353.sh</path>
+    <name>VolkyTFColl</name>
+    <image>./volkytfcoll353/screenshot.png</image>
+    <desc>OpenTIE reimplementation running Star Wars: TIE Fighter (1994, 1995 Collector's CD-ROM / 1998 Windows edition), native aarch64 Vulkan port. No game data included.</desc>
+    <releasedate>19940720T000000</releasedate>
+    <developer>elyosh (OpenTIE)</developer>
+    <publisher>LucasArts</publisher>
+    <genre>Simulation</genre>
+  </game>
+</gameList>
